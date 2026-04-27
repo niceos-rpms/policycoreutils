@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:selinuxproject:selinux:*:*:*:*:*:*:*:*",
+      "reason": "github SELinuxProject/selinux"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:policycoreutils:policycoreutils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libsemanage-devel = 3.8.1"
+    ],
+    "Requires": [
+      "libsemanage = 3.8.1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/policycoreutils@3.8.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b3bc8303940ce2466fc2384d9f58aecdfcb2bdbd52101035c056e91bda9cbb35",
+  "metadata_format": 2,
+  "package_dir": "policycoreutils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/policycoreutils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "policycoreutils-3.8.1.tar.gz",
+        "gost12": "56a1a73afa9ba527d982b0d22a64780415c043b27f81aac65ecbfdff2ea4bb42",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "policycoreutils-3.8.1.tar.gz",
+        "remote_url": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/policycoreutils-3.8.1.tar.gz",
+        "sha256": "eef23196b501d141cb95f5fc52ef1a7289f459b65e4415ea0fe9aeedc5d80ef2",
+        "size": 758726,
+        "token": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/policycoreutils-3.8.1.tar.gz",
+        "wanted": "policycoreutils-3.8.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.8.1-1",
+    "gost12": "1a5558390dea7126cc7ce6f5a8c3ebbea95152290ad13ed0bcc3a69014c9d443",
+    "license": "Public Domain",
+    "name_tag": "policycoreutils",
+    "preprocessed_sha256": "20b37fe61adc14774af9fd4a6d6e8746296b2507eb3861507a0cda192fa7a1bb",
+    "release": "1",
+    "sha256": "2cff170a7193ae1f7306251818ff29eb696bae4ea5b4c0227a7c35a1fc2369a4",
+    "summary": "Utilities for managing SELinux policies",
+    "url": "https://github.com/SELinuxProject/selinux/wiki",
+    "version": "3.8.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "SELinuxProject/selinux"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

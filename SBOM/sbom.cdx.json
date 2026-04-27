@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/SELinuxProject/selinux/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "name": "policycoreutils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "policycoreutils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2cff170a7193ae1f7306251818ff29eb696bae4ea5b4c0227a7c35a1fc2369a4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b3bc8303940ce2466fc2384d9f58aecdfcb2bdbd52101035c056e91bda9cbb35"
+        }
+      ],
+      "purl": "pkg:rpm/policycoreutils@3.8.1-1",
+      "type": "library",
+      "version": "3.8.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eef23196b501d141cb95f5fc52ef1a7289f459b65e4415ea0fe9aeedc5d80ef2"
+        }
+      ],
+      "name": "policycoreutils-3.8.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/SELinuxProject/selinux/releases/download/3.8.1/policycoreutils-3.8.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "policycoreutils-3.8.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/SELinuxProject/selinux/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "name": "policycoreutils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "policycoreutils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2cff170a7193ae1f7306251818ff29eb696bae4ea5b4c0227a7c35a1fc2369a4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b3bc8303940ce2466fc2384d9f58aecdfcb2bdbd52101035c056e91bda9cbb35"
+        }
+      ],
+      "purl": "pkg:rpm/policycoreutils@3.8.1-1",
+      "type": "library",
+      "version": "3.8.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
